@@ -164,7 +164,12 @@ a.chap:active { background: var(--wash); }
 .facts { display: grid; gap: .35rem; font-size: .9rem; line-height: 1.55; }
 .facts div { display: flex; gap: .7rem; align-items: baseline; }
 .facts dt { flex: none; white-space: nowrap; color: var(--oxblood); font-size: .78rem; letter-spacing: .1em; }
-.facts .cmd { font-size: .95rem; color: var(--ink); overflow-wrap: anywhere; }
+.facts .cmd { font-size: .95rem; color: var(--ink); white-space: nowrap; }
+.facts dd { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: .1rem; row-gap: .2rem; min-width: 0; }
+.facts .sep { color: var(--hair); padding: 0 .45rem; }
+.entries.greek { --symf: 2.3rem; }
+.entries.greek .toggle { grid-template-columns: 1.3rem calc(var(--symw, 2.2) * var(--symf) + .3rem) minmax(0, 1fr); }
+.entries.greek .toggle .sym { font-size: var(--symf); overflow: visible; }
 
 .say { display: block; border-radius: 2px; }
 .ex {
@@ -252,6 +257,8 @@ img.mi { font-size: 1.05em; }
   .toggle { grid-template-columns: 1.1rem 3.8rem minmax(0, 1fr); column-gap: .4rem; }
   .toggle .sym { font-size: 2.15rem; }
   .toggle.wide { grid-template-columns: 1.1rem minmax(0, 1fr); }
+  .entries.greek { --symf: 1.95rem; }
+  .entries.greek .toggle { grid-template-columns: 1.1rem calc(var(--symw, 2.2) * var(--symf) + .25rem) minmax(0, 1fr); }
   .detail { padding-left: 0; }
   .bar { gap: .35rem; }
   .primary { min-width: 0; padding: 0 .75rem; }
