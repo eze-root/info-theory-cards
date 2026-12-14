@@ -1,0 +1,26 @@
+Greek alphabet pronunciation audio
+
+These synthetic MP3s may be shared and redistributed, including on public
+websites and in the Greek alphabet practice recording.
+
+British English — Kokoro bf_emma
+All 24 letter names, “p sub theta of x” and “theta hat”.
+
+American English — Kokoro af_heart
+theta-us.mp3 only.
+
+Generated locally with Kokoro-82M v1.0 and ONNX Runtime. The upstream
+model and ONNX distribution are published under Apache License 2.0.
+The MP3s contain generated speech only. No model weights, voice files,
+dictionary recordings or system voices are distributed here.
+
+Kokoro by hexgrad
+https://huggingface.co/hexgrad/Kokoro-82M
+ONNX model and voice files
+https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX
+Apache License 2.0
+https://www.apache.org/licenses/LICENSE-2.0
+
+Pronunciation targets come from greek/verified.tex and greek/references.md.
+The input uses Kokoro's English phoneme symbols as documented by Misaki.
+https://github.com/hexgrad/misaki/blob/main/EN_PHONES.md
