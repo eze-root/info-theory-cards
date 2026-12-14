@@ -39,6 +39,18 @@
   window.addEventListener("hashchange", openHash);
   openHash();
 
+  /* ---------------- keep the page clear of the fixed bar ---------------- */
+  const barEl = $(".bar");
+  if (barEl) {
+    const fit = () => {
+      document.documentElement.style.setProperty("--bar-real", barEl.getBoundingClientRect().height + "px");
+      document.body.classList.add("bar-measured");
+    };
+    fit();
+    window.addEventListener("resize", fit);
+    if (window.ResizeObserver) new ResizeObserver(fit).observe(barEl);
+  }
+
   /* ---------------- player: one <audio>, never overlapping ---------------- */
   const audio = new Audio();
   audio.preload = "none";
