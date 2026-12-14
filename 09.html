@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F6F2EA">
+<title>09 信息论 · 数学符号与读音</title>
+<link rel="preload" href="assets/fonts/STIXTwoText-Regular.otf" as="font" type="font/otf" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="has-bar">
+<div class="page">
+<header class="head"><span><a href="index.html">数学符号与读音</a></span><span><span class="sc" lang="en">chapter</span> 09</span></header>
+<section class="chap-title">
+  <p class="chap-no">09</p>
+  <h1>信息论</h1>
+  <p class="chap-en sc" lang="en">Information Theory</p>
+  <p class="chap-meta"><span>12 项</span><button class="link" type="button" id="expandall">全部展开</button></p>
+</section>
+<section class="entries" aria-label="信息论">
+  <article class="entry" id="c09-01" data-ex="1">
+    <div class="eh">
+      <button class="toggle" type="button" aria-expanded="false" aria-controls="d-c09-01">
+        <span class="no">01</span>
+        <span class="sym"><img class="m" src="m/47408ca0e0b43f.svg" alt="i(x)" style="width:1.694em;height:1.000em;vertical-align:-0.250em" decoding="async"></span>
+        <span class="names">
+          <span class="line1"><span class="cn">自信息</span><span class="en" lang="en">self-information</span></span>
+          <span class="ipa" lang="en-fonipa">/ˌself ɪn.fəˈmeɪ.ʃən/</span>
+          <span class="use">用结果概率的负对数衡量这次观察带来的信息。结果越罕见，自信息越大。</span>
+        </span>
+      </button>
+      <button class="play" type="button" data-audio="c09-01" aria-label="朗读 self-information"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></button>
+    </div>
+    <div class="detail" id="d-c09-01" hidden>
+      <div class="dhead">
+        <dl class="facts"><div><dt>输入</dt><dd><code class="cmd">i(x)</code></dd></div><div><dt>用途</dt><dd>用结果概率的负对数衡量这次观察带来的信息。结果越罕见，自信息越大。</dd></div></dl>
+      </div>
+      <button class="say ex" type="button" data-audio="c09-01-ex">
+        <span class="label sc" lang="en">example</span>
+        <span class="exm"><img class="m" src="m/eafb615b8401cb.svg" alt="i(x)=-\log_2\tfrac18=3" style="width:8.350em;height:1.190em;vertical-align:-0.345em" decoding="async"></span>
+        <span class="spoken" lang="en">I of X equals minus the logarithm to base two of one eighth, which equals three.</span>
+        <span class="meaning">结果 x 出现的概率为八分之一。观察到它，就获得 3 比特的信息。</span>
+        <span class="playmark"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></span>
+      </button>
+    </div>
+  </article>
+  <article class="entry" id="c09-02" data-ex="1">
+    <div class="eh">
+      <button class="toggle wide" type="button" aria-expanded="false" aria-controls="d-c09-02">
+        <span class="no">02</span>
+        <span class="sym"><img class="m" src="m/8b943b07b13475.svg" alt="H(X)" style="width:2.597em;height:1.000em;vertical-align:-0.250em" decoding="async"></span>
+        <span class="names">
+          <span class="line1"><span class="cn">熵</span><span class="en" lang="en">entropy</span></span>
+          <span class="ipa" lang="en-fonipa">/ˈen.trə.pi/</span>
+          <span class="use">按出现概率对各结果的自信息取平均，衡量观察前的不确定性。</span>
+        </span>
+      </button>
+      <button class="play" type="button" data-audio="c09-02" aria-label="朗读 entropy"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></button>
+    </div>
+    <div class="detail" id="d-c09-02" hidden>
+      <div class="dhead">
+        <dl class="facts"><div><dt>输入</dt><dd><code class="cmd">H(X)</code></dd></div><div><dt>用途</dt><dd>按出现概率对各结果的自信息取平均，衡量观察前的不确定性。</dd></div></dl>
+      </div>
+      <button class="say ex" type="button" data-audio="c09-02-ex">
+        <span class="label sc" lang="en">example</span>
+        <span class="exm"><img class="m" src="m/c823ee6ebd04ce.svg" alt="H(X)=1" style="width:4.431em;height:1.000em;vertical-align:-0.250em" decoding="async"></span>
+        <span class="spoken" lang="en">The entropy of X equals one.</span>
+        <span class="meaning">若 X 记录一次公平抛硬币的结果，正反面各占一半，平均信息量为 1 比特。</span>
+        <span class="playmark"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></span>
+      </button>
+    </div>
+  </article>
+  <article class="entry" id="c09-03" data-ex="1">
+    <div class="eh">
+      <button class="toggle wide" type="button" aria-expanded="false" aria-controls="d-c09-03">
+        <span class="no">03</span>
+        <span class="sym"><img class="m" src="m/86eb9e3002c67c.svg" alt="H(X\mid Y)" style="width:4.233em;height:1.000em;vertical-align:-0.250em" decoding="async"></span>
+        <span class="names">
+          <span class="line1"><span class="cn">条件熵</span><span class="en" lang="en">conditional entropy</span></span>
+          <span class="ipa" lang="en-fonipa">/kənˈdɪʃ.ən.əl ˈen.trə.pi/</span>
+          <span class="use">先算出 Y 取各个值时 X 的熵，再按 Y 的分布取平均，得到剩余的不确定性。</span>
+        </span>
+      </button>
+      <button class="play" type="button" data-audio="c09-03" aria-label="朗读 conditional entropy"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></button>
+    </div>
+    <div class="detail" id="d-c09-03" hidden>
+      <div class="dhead">
+        <dl class="facts"><div><dt>输入</dt><dd><code class="cmd">H(X\mid Y)</code></dd></div><div><dt>用途</dt><dd>先算出 Y 取各个值时 X 的熵，再按 Y 的分布取平均，得到剩余的不确定性。</dd></div></dl>
+      </div>
+      <button class="say ex" type="button" data-audio="c09-03-ex">
+        <span class="label sc" lang="en">example</span>
+        <span class="exm"><img class="m" src="m/47aa64750b395a.svg" alt="H(X\mid X)=0" style="width:6.171em;height:1.000em;vertical-align:-0.250em" decoding="async"></span>
+        <span class="spoken" lang="en">The conditional entropy of X given X equals zero.</span>
+        <span class="meaning">知道了 X 的取值，就能确定 X 本身，剩余的不确定性为零。</span>
+        <span class="playmark"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></span>
+      </button>
+    </div>
+  </article>
+  <article class="entry" id="c09-04" data-ex="1">
+    <div class="eh">
+      <button class="toggle wide" type="button" aria-expanded="false" aria-controls="d-c09-04">
+        <span class="no">04</span>
+        <span class="sym"><img class="m" src="m/f53ad687564f4c.svg" alt="H(X,Y)" style="width:3.789em;height:1.000em;vertical-align:-0.250em" decoding="async"></span>
+        <span class="names">
+          <span class="line1"><span class="cn">联合熵</span><span class="en" lang="en">joint entropy</span></span>
+          <span class="ipa" lang="en-fonipa">/dʒɔɪnt ˈen.trə.pi/</span>
+          <span class="use">把两个变量的取值组成一对，衡量同时确定这两个值需要的平均信息量。</span>
+        </span>
+      </button>
+      <button class="play" type="button" data-audio="c09-04" aria-label="朗读 joint entropy"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></button>
+    </div>
+    <div class="detail" id="d-c09-04" hidden>
+      <div class="dhead">
+        <dl class="facts"><div><dt>输入</dt><dd><code class="cmd">H(X,Y)</code></dd></div><div><dt>用途</dt><dd>把两个变量的取值组成一对，衡量同时确定这两个值需要的平均信息量。</dd></div></dl>
+      </div>
+      <button class="say ex" type="button" data-audio="c09-04-ex">
+        <span class="label sc" lang="en">example</span>
+        <span class="exm"><img class="m" src="m/491cc230894146.svg" alt="H(X,Y)=2" style="width:5.622em;height:1.000em;vertical-align:-0.250em" decoding="async"></span>
+        <span class="spoken" lang="en">The joint entropy of X and Y equals two.</span>
+        <span class="meaning">若 X、Y 分别记录两次独立的公平抛硬币结果，四种组合等可能，联合熵为 2 比特。</span>
+        <span class="playmark"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></span>
+      </button>
+    </div>
+  </article>
+  <article class="entry" id="c09-05" data-ex="1">
+    <div class="eh">
+      <button class="toggle wide" type="button" aria-expanded="false" aria-controls="d-c09-05">
+        <span class="no">05</span>
+        <span class="sym"><img class="m" src="m/4f3c1ad7498f1b.svg" alt="I(X;Y)" style="width:3.450em;height:1.000em;vertical-align:-0.250em" decoding="async"></span>
+        <span class="names">
+          <span class="line1"><span class="cn">互信息</span><span class="en" lang="en">mutual information</span></span>
+          <span class="ipa" lang="en-fonipa">/ˈmjuː.tju.əl ˌɪn.fəˈmeɪ.ʃən/</span>
+          <span class="use">衡量知道一个变量后，另一个变量的不确定性平均减少了多少。</span>
+        </span>
+      </button>
+      <button class="play" type="button" data-audio="c09-05" aria-label="朗读 mutual information"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></button>
+    </div>
+    <div class="detail" id="d-c09-05" hidden>
+      <div class="dhead">
+        <dl class="facts"><div><dt>输入</dt><dd><code class="cmd">I(X;Y)</code></dd></div><div><dt>用途</dt><dd>衡量知道一个变量后，另一个变量的不确定性平均减少了多少。</dd></div></dl>
+      </div>
+      <button class="say ex" type="button" data-audio="c09-05-ex">
+        <span class="label sc" lang="en">example</span>
+        <span class="exm"><img class="m" src="m/10668353d3b8b6.svg" alt="I(X;Y)=0" style="width:5.283em;height:1.000em;vertical-align:-0.250em" decoding="async"></span>
+        <span class="spoken" lang="en">The mutual information between X and Y equals zero.</span>
+        <span class="meaning">若两次抛硬币相互独立，知道第一次的结果对预测第二次没有帮助。</span>
+        <span class="playmark"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></span>
+      </button>
+    </div>
+  </article>
+  <article class="entry" id="c09-06" data-ex="1">
+    <div class="eh">
+      <button class="toggle wide" type="button" aria-expanded="false" aria-controls="d-c09-06">
+        <span class="no">06</span>
+        <span class="sym"><img class="m" src="m/4cd2239f313297.svg" alt="I(X;Y\mid Z)" style="width:5.037em;height:1.000em;vertical-align:-0.250em" decoding="async"></span>
+        <span class="names">
+          <span class="line1"><span class="cn">条件互信息</span><span class="en" lang="en">conditional mutual information</span></span>
+          <span class="ipa" lang="en-fonipa">/kənˈdɪʃ.ən.əl ˈmjuː.tju.əl ˌɪn.fəˈmeɪ.ʃən/</span>
+          <span class="use">已知 Z 后，再知道 Y 能使 X 的不确定性平均减少多少。</span>
+        </span>
+      </button>
+      <button class="play" type="button" data-audio="c09-06" aria-label="朗读 conditional mutual information"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></button>
+    </div>
+    <div class="detail" id="d-c09-06" hidden>
+      <div class="dhead">
+        <dl class="facts"><div><dt>输入</dt><dd><code class="cmd">I(X;Y\mid Z)</code></dd></div><div><dt>用途</dt><dd>已知 Z 后，再知道 Y 能使 X 的不确定性平均减少多少。</dd></div></dl>
+      </div>
+      <button class="say ex" type="button" data-audio="c09-06-ex">
+        <span class="label sc" lang="en">example</span>
+        <span class="exm"><img class="m" src="m/796e393866cd0b.svg" alt="I(X;Y\mid Z)=1" style="width:6.871em;height:1.000em;vertical-align:-0.250em" decoding="async"></span>
+        <span class="spoken" lang="en">The conditional mutual information between X and Y given Z equals one.</span>
+        <span class="meaning">设 X、Y 是独立的公平比特，Z 记录两者是否相同。只看 Z 猜不出 X，再看 Y 就能确定 X，恰好减少 1 比特。</span>
+        <span class="playmark"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></span>
+      </button>
+    </div>
+  </article>
+  <article class="entry" id="c09-07" data-ex="1">
+    <div class="eh">
+      <button class="toggle wide" type="button" aria-expanded="false" aria-controls="d-c09-07">
+        <span class="no">07</span>
+        <span class="sym"><img class="m" src="m/93e1a7c0181aad.svg" alt="D_{\mathrm{KL}}(P\Vert Q)" style="width:4.833em;height:1.000em;vertical-align:-0.250em" decoding="async"></span>
+        <span class="names">
+          <span class="line1"><span class="cn">KL 散度（相对熵）</span><span class="en" lang="en">KL divergence</span></span>
+          <span class="ipa" lang="en-fonipa">/ˌkeɪ ˈel daɪˈvɜː.dʒəns/</span>
+          <span class="use">按真实分布 P 取平均，衡量用 Q 代替 P 带来的额外对数损失。交换两者通常会改变结果。</span>
+        </span>
+      </button>
+      <button class="play" type="button" data-audio="c09-07" aria-label="朗读 KL divergence"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></button>
+    </div>
+    <div class="detail" id="d-c09-07" hidden>
+      <div class="dhead">
+        <dl class="facts"><div><dt>输入</dt><dd><code class="cmd">D_{\mathrm{KL}}(P\Vert Q)</code></dd></div><div><dt>用途</dt><dd>按真实分布 P 取平均，衡量用 Q 代替 P 带来的额外对数损失。交换两者通常会改变结果。</dd></div></dl>
+      </div>
+      <button class="say ex" type="button" data-audio="c09-07-ex">
+        <span class="label sc" lang="en">example</span>
+        <span class="exm"><img class="m" src="m/6d86ad3d250c83.svg" alt="D_{\mathrm{KL}}(P\Vert P)=0" style="width:6.657em;height:1.000em;vertical-align:-0.250em" decoding="async"></span>
+        <span class="spoken" lang="en">The K L divergence from P to itself equals zero.</span>
+        <span class="meaning">模型和真实分布完全一致，每个可能结果的概率比都为 1，取对数后为零。</span>
+        <span class="playmark"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></span>
+      </button>
+    </div>
+  </article>
+  <article class="entry" id="c09-08" data-ex="1">
+    <div class="eh">
+      <button class="toggle wide" type="button" aria-expanded="false" aria-controls="d-c09-08">
+        <span class="no">08</span>
+        <span class="sym"><img class="m" src="m/0a90f6006c7970.svg" alt="H(P,Q)" style="width:3.595em;height:1.000em;vertical-align:-0.250em" decoding="async"></span>
+        <span class="names">
+          <span class="line1"><span class="cn">交叉熵</span><span class="en" lang="en">cross-entropy</span></span>
+          <span class="ipa" lang="en-fonipa">/ˌkrɒs ˈen.trə.pi/</span>
+          <span class="use">数据来自 P，用模型 Q 给实际结果分配概率，再对这些概率的负对数取平均。</span>
+        </span>
+      </button>
+      <button class="play" type="button" data-audio="c09-08" aria-label="朗读 cross-entropy"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></button>
+    </div>
+    <div class="detail" id="d-c09-08" hidden>
+      <div class="dhead">
+        <dl class="facts"><div><dt>输入</dt><dd><code class="cmd">H(P,Q)</code></dd></div><div><dt>用途</dt><dd>数据来自 P，用模型 Q 给实际结果分配概率，再对这些概率的负对数取平均。</dd></div></dl>
+      </div>
+      <button class="say ex" type="button" data-audio="c09-08-ex">
+        <span class="label sc" lang="en">example</span>
+        <span class="exm"><img class="m" src="m/8b40b983f3c7f2.svg" alt="H(P,Q)=1+0.2=1.2" style="width:10.539em;height:1.000em;vertical-align:-0.250em" decoding="async"></span>
+        <span class="spoken" lang="en">The cross-entropy of P and Q equals one plus zero point two, which equals one point two.</span>
+        <span class="meaning">若信源 P 的熵为 1 比特，模型 Q 带来的 KL 散度为 0.2 比特，两者相加，交叉熵就是 1.2 比特。</span>
+        <span class="playmark"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></span>
+      </button>
+    </div>
+  </article>
+  <article class="entry" id="c09-09" data-ex="1">
+    <div class="eh">
+      <button class="toggle" type="button" aria-expanded="false" aria-controls="d-c09-09">
+        <span class="no">09</span>
+        <span class="sym"><img class="m" src="m/32096c2e0eff33.svg" alt="C" style="width:0.786em;height:0.683em;vertical-align:-0.000em" decoding="async"></span>
+        <span class="names">
+          <span class="line1"><span class="cn">信道容量</span><span class="en" lang="en">channel capacity</span></span>
+          <span class="ipa" lang="en-fonipa">/ˈtʃæn.əl kəˈpæs.ə.ti/</span>
+          <span class="use">每次使用信道能可靠传输的信息量的上确界。可靠指码长增加时，错误概率能趋于零。</span>
+        </span>
+      </button>
+      <button class="play" type="button" data-audio="c09-09" aria-label="朗读 channel capacity"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></button>
+    </div>
+    <div class="detail" id="d-c09-09" hidden>
+      <div class="dhead">
+        <dl class="facts"><div><dt>输入</dt><dd><code class="cmd">C</code></dd></div><div><dt>用途</dt><dd>每次使用信道能可靠传输的信息量的上确界。可靠指码长增加时，错误概率能趋于零。</dd></div></dl>
+      </div>
+      <button class="say ex" type="button" data-audio="c09-09-ex">
+        <span class="label sc" lang="en">example</span>
+        <span class="exm"><img class="m" src="m/a849071d642a6b.svg" alt="C=\max_{P_X}I(X;Y)" style="width:7.597em;height:1.596em;vertical-align:-0.846em" decoding="async"></span>
+        <span class="spoken" lang="en">C equals the maximum, over all input distributions P sub X, of the mutual information between X and Y.</span>
+        <span class="meaning">对给定的离散无记忆信道，改变输入分布，使输入与输出的互信息最大。最大值就是信道容量。</span>
+        <span class="playmark"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></span>
+      </button>
+    </div>
+  </article>
+  <article class="entry" id="c09-10" data-ex="1">
+    <div class="eh">
+      <button class="toggle" type="button" aria-expanded="false" aria-controls="d-c09-10">
+        <span class="no">10</span>
+        <span class="sym"><img class="m" src="m/06576556d1ad80.svg" alt="R" style="width:0.767em;height:0.683em;vertical-align:-0.000em" decoding="async"></span>
+        <span class="names">
+          <span class="line1"><span class="cn">码率</span><span class="en" lang="en">code rate</span></span>
+          <span class="ipa" lang="en-fonipa">/kəʊd reɪt/</span>
+          <span class="use">对二进制分组码，用每组信息比特数除以编码后的总比特数。</span>
+        </span>
+      </button>
+      <button class="play" type="button" data-audio="c09-10" aria-label="朗读 code rate"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></button>
+    </div>
+    <div class="detail" id="d-c09-10" hidden>
+      <div class="dhead">
+        <dl class="facts"><div><dt>输入</dt><dd><code class="cmd">R</code></dd></div><div><dt>用途</dt><dd>对二进制分组码，用每组信息比特数除以编码后的总比特数。</dd></div></dl>
+      </div>
+      <button class="say ex" type="button" data-audio="c09-10-ex">
+        <span class="label sc" lang="en">example</span>
+        <span class="exm"><img class="m" src="m/b0d1de100300cb.svg" alt="R=\frac{k}{n}=\frac47" style="width:5.014em;height:2.057em;vertical-align:-0.686em" decoding="async"></span>
+        <span class="spoken" lang="en">R equals K divided by N, which equals four sevenths.</span>
+        <span class="meaning">把 4 个信息比特编成 7 个比特发送，码率为七分之四。编码增加了 3 个比特的冗余。</span>
+        <span class="playmark"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></span>
+      </button>
+    </div>
+  </article>
+  <article class="entry" id="c09-11" data-ex="1">
+    <div class="eh">
+      <button class="toggle wide" type="button" aria-expanded="false" aria-controls="d-c09-11">
+        <span class="no">11</span>
+        <span class="sym"><img class="m" src="m/976d5c9257f5b3.svg" alt="d(x,\hat{x})" style="width:2.886em;height:1.000em;vertical-align:-0.250em" decoding="async"></span>
+        <span class="names">
+          <span class="line1"><span class="cn">失真度量</span><span class="en" lang="en">distortion measure</span></span>
+          <span class="ipa" lang="en-fonipa">/dɪˈstɔː.ʃən ˈmeʒ.ə/</span>
+          <span class="use">给原始值和重构值之间的差异指定代价，用于评价有损压缩的质量。</span>
+        </span>
+      </button>
+      <button class="play" type="button" data-audio="c09-11" aria-label="朗读 distortion measure"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></button>
+    </div>
+    <div class="detail" id="d-c09-11" hidden>
+      <div class="dhead">
+        <dl class="facts"><div><dt>输入</dt><dd><code class="cmd">d(x,\hat{x})</code></dd></div><div><dt>用途</dt><dd>给原始值和重构值之间的差异指定代价，用于评价有损压缩的质量。</dd></div></dl>
+      </div>
+      <button class="say ex" type="button" data-audio="c09-11-ex">
+        <span class="label sc" lang="en">example</span>
+        <span class="exm"><img class="m" src="m/7fafa28621207d.svg" alt="d(0,1)=1" style="width:4.576em;height:1.000em;vertical-align:-0.250em" decoding="async"></span>
+        <span class="spoken" lang="en">D of zero and one equals one.</span>
+        <span class="meaning">采用汉明失真时，相同记 0，不同记 1。原始比特 0 被重构为 1，失真为 1。</span>
+        <span class="playmark"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></span>
+      </button>
+    </div>
+  </article>
+  <article class="entry" id="c09-12" data-ex="1">
+    <div class="eh">
+      <button class="toggle wide" type="button" aria-expanded="false" aria-controls="d-c09-12">
+        <span class="no">12</span>
+        <span class="sym"><img class="m" src="m/7a03a5fa6b4ab2.svg" alt="R(D)" style="width:2.400em;height:1.000em;vertical-align:-0.250em" decoding="async"></span>
+        <span class="names">
+          <span class="line1"><span class="cn">率失真函数</span><span class="en" lang="en">rate-distortion function</span></span>
+          <span class="ipa" lang="en-fonipa">/ˌreɪt dɪˈstɔː.ʃən ˈfʌŋk.ʃən/</span>
+          <span class="use">给定允许的平均失真上限 D，描述长块编码时每个信源符号所需的最低码率。</span>
+        </span>
+      </button>
+      <button class="play" type="button" data-audio="c09-12" aria-label="朗读 rate-distortion function"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></button>
+    </div>
+    <div class="detail" id="d-c09-12" hidden>
+      <div class="dhead">
+        <dl class="facts"><div><dt>输入</dt><dd><code class="cmd">R(D)</code></dd></div><div><dt>用途</dt><dd>给定允许的平均失真上限 D，描述长块编码时每个信源符号所需的最低码率。</dd></div></dl>
+      </div>
+      <button class="say ex" type="button" data-audio="c09-12-ex">
+        <span class="label sc" lang="en">example</span>
+        <span class="exm"><img class="m" src="m/fb241c1cd1b9c2.svg" alt="R(\tfrac12)=0" style="width:4.017em;height:1.190em;vertical-align:-0.345em" decoding="async"></span>
+        <span class="spoken" lang="en">R of one half equals zero.</span>
+        <span class="meaning">对独立的公平比特，若允许平均汉明失真达到一半，接收端一直输出 0 即可，无须发送信息。</span>
+        <span class="playmark"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></span>
+      </button>
+    </div>
+  </article>
+</section>
+<nav class="chapnav"><a class="prev" href="08.html">08 数理统计</a><a href="index.html">目录</a><a class="next" href="10.html">10 优化理论</a></nav>
+<footer class="foot"><a href="audio/credits.txt">音频为合成语音 · 来源说明</a><a href="assets/fonts/OFL.txt" lang="en">STIX Two · OFL</a></footer>
+</div>
+<div class="bar" role="region" aria-label="按章连播">
+  <button id="playall" class="primary" type="button" aria-pressed="false">本章连播</button>
+  <label class="exopt"><input type="checkbox" id="withex"> 含例式</label>
+  <div class="gap" role="radiogroup" aria-label="跟读间隔（秒）">
+    <button type="button" role="radio" data-gap="0" aria-checked="false">0</button>
+    <button type="button" role="radio" data-gap="2" aria-checked="true">2</button>
+    <button type="button" role="radio" data-gap="4" aria-checked="false">4</button>
+    <span class="gap-l">秒</span>
+  </div>
+  <p id="status" class="status" aria-live="polite"></p>
+</div>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

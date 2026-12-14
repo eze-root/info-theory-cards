@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F6F2EA">
+<title>10 优化理论 · 数学符号与读音</title>
+<link rel="preload" href="assets/fonts/STIXTwoText-Regular.otf" as="font" type="font/otf" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="has-bar">
+<div class="page">
+<header class="head"><span><a href="index.html">数学符号与读音</a></span><span><span class="sc" lang="en">chapter</span> 10</span></header>
+<section class="chap-title">
+  <p class="chap-no">10</p>
+  <h1>优化理论</h1>
+  <p class="chap-en sc" lang="en">Optimization</p>
+  <p class="chap-meta"><span>12 项</span><button class="link" type="button" id="expandall">全部展开</button></p>
+</section>
+<section class="entries" aria-label="优化理论">
+  <article class="entry" id="c10-01" data-ex="1">
+    <div class="eh">
+      <button class="toggle wide" type="button" aria-expanded="false" aria-controls="d-c10-01">
+        <span class="no">01</span>
+        <span class="sym"><img class="m" src="m/3e03f4706048fb.svg" alt="f(x)" style="width:1.947em;height:1.000em;vertical-align:-0.250em" decoding="async"></span>
+        <span class="names">
+          <span class="line1"><span class="cn">目标函数</span><span class="en" lang="en">objective function</span></span>
+          <span class="ipa" lang="en-fonipa">/əbˈdʒek.tɪv ˈfʌŋk.ʃən/</span>
+          <span class="use">给每个候选方案一个数值。优化的目标是让这个数值尽可能小或尽可能大。</span>
+        </span>
+      </button>
+      <button class="play" type="button" data-audio="c10-01" aria-label="朗读 objective function"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></button>
+    </div>
+    <div class="detail" id="d-c10-01" hidden>
+      <div class="dhead">
+        <dl class="facts"><div><dt>输入</dt><dd><code class="cmd">f(x)</code></dd></div><div><dt>用途</dt><dd>给每个候选方案一个数值。优化的目标是让这个数值尽可能小或尽可能大。</dd></div></dl>
+      </div>
+      <button class="say ex" type="button" data-audio="c10-01-ex">
+        <span class="label sc" lang="en">example</span>
+        <span class="exm"><img class="m" src="m/b14d312b70155c.svg" alt="f(x)=x^2+1" style="width:6.022em;height:1.114em;vertical-align:-0.250em" decoding="async"></span>
+        <span class="spoken" lang="en">F of X equals X squared plus one.</span>
+        <span class="meaning">若把函数值看作成本，选 x 为 1 时成本为 2，选 x 为 2 时成本为 5。</span>
+        <span class="playmark"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></span>
+      </button>
+    </div>
+  </article>
+  <article class="entry" id="c10-02" data-ex="1">
+    <div class="eh">
+      <button class="toggle wide" type="button" aria-expanded="false" aria-controls="d-c10-02">
+        <span class="no">02</span>
+        <span class="sym"><img class="m" src="m/9de42351c681c3.svg" alt="g(x)\leq 0" style="width:3.695em;height:1.000em;vertical-align:-0.250em" decoding="async"></span>
+        <span class="names">
+          <span class="line1"><span class="cn">不等式约束</span><span class="en" lang="en">inequality constraint</span></span>
+          <span class="ipa" lang="en-fonipa">/ˌɪn.ɪˈkwɒl.ə.ti kənˈstreɪnt/</span>
+          <span class="use">用不等式限制变量的取值。把各项移到左边，就能写成函数值不大于零的形式。</span>
+        </span>
+      </button>
+      <button class="play" type="button" data-audio="c10-02" aria-label="朗读 inequality constraint"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></button>
+    </div>
+    <div class="detail" id="d-c10-02" hidden>
+      <div class="dhead">
+        <dl class="facts"><div><dt>输入</dt><dd><code class="cmd">g(x)\leq 0</code></dd></div><div><dt>用途</dt><dd>用不等式限制变量的取值。把各项移到左边，就能写成函数值不大于零的形式。</dd></div></dl>
+      </div>
+      <button class="say ex" type="button" data-audio="c10-02-ex">
+        <span class="label sc" lang="en">example</span>
+        <span class="exm"><img class="m" src="m/3b7d5db15ee9a2.svg" alt="1-x\leq 0" style="width:4.127em;height:0.780em;vertical-align:-0.136em" decoding="async"></span>
+        <span class="spoken" lang="en">One minus X is less than or equal to zero.</span>
+        <span class="meaning">把 x 移到右边可得 x 至少为 1。取 1 恰好满足边界条件，取 0 则违反约束。</span>
+        <span class="playmark"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></span>
+      </button>
+    </div>
+  </article>
+  <article class="entry" id="c10-03" data-ex="1">
+    <div class="eh">
+      <button class="toggle" type="button" aria-expanded="false" aria-controls="d-c10-03">
+        <span class="no">03</span>
+        <span class="sym"><img class="m" src="m/9d10d840c9bacd.svg" alt="\mathcal{F}" style="width:0.818em;height:0.683em;vertical-align:-0.000em" decoding="async"></span>
+        <span class="names">
+          <span class="line1"><span class="cn">可行集</span><span class="en" lang="en">feasible set</span></span>
+          <span class="ipa" lang="en-fonipa">/ˈfiː.zə.bəl set/</span>
+          <span class="use">收集同时满足所有约束的候选点。求解时只在这个集合内比较目标函数值。</span>
+        </span>
+      </button>
+      <button class="play" type="button" data-audio="c10-03" aria-label="朗读 feasible set"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></button>
+    </div>
+    <div class="detail" id="d-c10-03" hidden>
+      <div class="dhead">
+        <dl class="facts"><div><dt>输入</dt><dd><code class="cmd">\mathcal{F}</code></dd></div><div><dt>用途</dt><dd>收集同时满足所有约束的候选点。求解时只在这个集合内比较目标函数值。</dd></div></dl>
+      </div>
+      <button class="say ex" type="button" data-audio="c10-03-ex">
+        <span class="label sc" lang="en">example</span>
+        <span class="exm"><img class="m" src="m/6c48276f106215.svg" alt="\mathcal{F}=[1,\infty)" style="width:4.762em;height:1.000em;vertical-align:-0.250em" decoding="async"></span>
+        <span class="spoken" lang="en">The feasible set is the interval from one, inclusive, to infinity.</span>
+        <span class="meaning">若实数 x 只需满足 1−x 不大于零，可行集就包含 1 和所有大于 1 的实数。</span>
+        <span class="playmark"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></span>
+      </button>
+    </div>
+  </article>
+  <article class="entry" id="c10-04" data-ex="1">
+    <div class="eh">
+      <button class="toggle" type="button" aria-expanded="false" aria-controls="d-c10-04">
+        <span class="no">04</span>
+        <span class="sym"><img class="m" src="m/5548cb1836df21.svg" alt="\min" style="width:1.667em;height:0.668em;vertical-align:-0.000em" decoding="async"></span>
+        <span class="names">
+          <span class="line1"><span class="cn">最小值</span><span class="en" lang="en">minimum</span></span>
+          <span class="ipa" lang="en-fonipa">/ˈmɪn.ɪ.məm/</span>
+          <span class="use">在可行点中比较目标函数的输出，取实际能达到的最小数值。</span>
+        </span>
+      </button>
+      <button class="play" type="button" data-audio="c10-04" aria-label="朗读 minimum"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></button>
+    </div>
+    <div class="detail" id="d-c10-04" hidden>
+      <div class="dhead">
+        <dl class="facts"><div><dt>输入</dt><dd><code class="cmd">\min</code></dd></div><div><dt>用途</dt><dd>在可行点中比较目标函数的输出，取实际能达到的最小数值。</dd></div></dl>
+      </div>
+      <button class="say ex" type="button" data-audio="c10-04-ex">
+        <span class="label sc" lang="en">example</span>
+        <span class="exm"><img class="m" src="m/285013c5737274.svg" alt="\min_{x\geq 1}(x^2+1)=2" style="width:7.020em;height:1.740em;vertical-align:-0.876em" decoding="async"></span>
+        <span class="spoken" lang="en">The minimum of X squared plus one over all X greater than or equal to one is two.</span>
+        <span class="meaning">当 x 至少为 1 时，它的平方至少为 1。再加 1，最低成本就是 2。</span>
+        <span class="playmark"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></span>
+      </button>
+    </div>
+  </article>
+  <article class="entry" id="c10-05" data-ex="1">
+    <div class="eh">
+      <button class="toggle wide" type="button" aria-expanded="false" aria-controls="d-c10-05">
+        <span class="no">05</span>
+        <span class="sym"><img class="m" src="m/7f88c4fa716cce.svg" alt="\operatorname*{arg\,min}" style="width:3.239em;height:0.862em;vertical-align:-0.194em" decoding="async"></span>
+        <span class="names">
+          <span class="line1"><span class="cn">最小值点集</span><span class="en" lang="en">arg min</span></span>
+          <span class="ipa" lang="en-fonipa">/ˌɑːɡ ˈmɪn/</span>
+          <span class="use">找出使目标函数达到最小值的所有输入。若有多个并列最优解，就全部保留。</span>
+        </span>
+      </button>
+      <button class="play" type="button" data-audio="c10-05" aria-label="朗读 arg min"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></button>
+    </div>
+    <div class="detail" id="d-c10-05" hidden>
+      <div class="dhead">
+        <dl class="facts"><div><dt>输入</dt><dd><code class="cmd">\operatorname*{arg\,min}</code></dd></div><div><dt>用途</dt><dd>找出使目标函数达到最小值的所有输入。若有多个并列最优解，就全部保留。</dd></div></dl>
+      </div>
+      <button class="say ex" type="button" data-audio="c10-05-ex">
+        <span class="label sc" lang="en">example</span>
+        <span class="exm"><img class="m" src="m/dfcc380f876244.svg" alt="\operatorname*{arg\,min}_{x\geq 1}f(x)=\{1\}" style="width:8.185em;height:1.821em;vertical-align:-1.071em" decoding="async"></span>
+        <span class="spoken" lang="en">For X greater than or equal to one, the set of minimisers of F of X is the singleton set containing one.</span>
+        <span class="meaning">目标函数为 x 的平方加 1，且 x 至少为 1。只有输入 1 能达到最低成本 2，所以解集只含 1。</span>
+        <span class="playmark"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></span>
+      </button>
+    </div>
+  </article>
+  <article class="entry" id="c10-06" data-ex="1">
+    <div class="eh">
+      <button class="toggle wide" type="button" aria-expanded="false" aria-controls="d-c10-06">
+        <span class="no">06</span>
+        <span class="sym"><img class="m" src="m/fca47e124c382d.svg" alt="\operatorname*{arg\,max}" style="width:3.433em;height:0.625em;vertical-align:-0.194em" decoding="async"></span>
+        <span class="names">
+          <span class="line1"><span class="cn">最大值点集</span><span class="en" lang="en">arg max</span></span>
+          <span class="ipa" lang="en-fonipa">/ˌɑːɡ ˈmæks/</span>
+          <span class="use">找出使目标函数达到最大值的所有输入，常用于选择得分最高的方案。</span>
+        </span>
+      </button>
+      <button class="play" type="button" data-audio="c10-06" aria-label="朗读 arg max"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></button>
+    </div>
+    <div class="detail" id="d-c10-06" hidden>
+      <div class="dhead">
+        <dl class="facts"><div><dt>输入</dt><dd><code class="cmd">\operatorname*{arg\,max}</code></dd></div><div><dt>用途</dt><dd>找出使目标函数达到最大值的所有输入，常用于选择得分最高的方案。</dd></div></dl>
+      </div>
+      <button class="say ex" type="button" data-audio="c10-06-ex">
+        <span class="label sc" lang="en">example</span>
+        <span class="exm"><img class="m" src="m/08fa45d7baafad.svg" alt="\operatorname*{arg\,max}_{x}(3-x^2)=\{0\}" style="width:9.787em;height:1.758em;vertical-align:-0.894em" decoding="async"></span>
+        <span class="spoken" lang="en">The set of maximisers of three minus X squared over all real X is the singleton set containing zero.</span>
+        <span class="meaning">在实数范围内，只有 x 为 0 时平方项才为零。最高分是 3，对应的输入是 0。</span>
+        <span class="playmark"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></span>
+      </button>
+    </div>
+  </article>
+  <article class="entry" id="c10-07" data-ex="1">
+    <div class="eh">
+      <button class="toggle wide" type="button" aria-expanded="false" aria-controls="d-c10-07">
+        <span class="no">07</span>
+        <span class="sym"><img class="m" src="m/5419833cd5b617.svg" alt="\nabla f(x)" style="width:2.780em;height:1.000em;vertical-align:-0.250em" decoding="async"></span>
+        <span class="names">
+          <span class="line1"><span class="cn">梯度</span><span class="en" lang="en">gradient</span></span>
+          <span class="ipa" lang="en-fonipa">/ˈɡreɪ.di.ənt/</span>
+          <span class="use">把各坐标的一阶偏导数组成向量。在欧氏空间里，非零梯度指向函数局部上升最快的方向。</span>
+        </span>
+      </button>
+      <button class="play" type="button" data-audio="c10-07" aria-label="朗读 gradient"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></button>
+    </div>
+    <div class="detail" id="d-c10-07" hidden>
+      <div class="dhead">
+        <dl class="facts"><div><dt>输入</dt><dd><code class="cmd">\nabla f(x)</code></dd></div><div><dt>用途</dt><dd>把各坐标的一阶偏导数组成向量。在欧氏空间里，非零梯度指向函数局部上升最快的方向。</dd></div></dl>
+      </div>
+      <button class="say ex" type="button" data-audio="c10-07-ex">
+        <span class="label sc" lang="en">example</span>
+        <span class="exm"><img class="m" src="m/ce1fa71eb29c6b.svg" alt="\nabla f(1,2)=(2,4)^{\mathsf{T}}" style="width:7.766em;height:1.149em;vertical-align:-0.250em" decoding="async"></span>
+        <span class="spoken" lang="en">The gradient of F at the point one, two is the column vector with entries two and four.</span>
+        <span class="meaning">若函数为两个坐标的平方和，各偏导数就是对应坐标的两倍。在点 (1, 2) 处得到分量为 2 和 4 的列向量。</span>
+        <span class="playmark"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></span>
+      </button>
+    </div>
+  </article>
+  <article class="entry" id="c10-08" data-ex="1">
+    <div class="eh">
+      <button class="toggle wide" type="button" aria-expanded="false" aria-controls="d-c10-08">
+        <span class="no">08</span>
+        <span class="sym"><img class="m" src="m/cd911166bf950e.svg" alt="\nabla^2 f(x)" style="width:3.228em;height:1.064em;vertical-align:-0.250em" decoding="async"></span>
+        <span class="names">
+          <span class="line1"><span class="cn">海森矩阵</span><span class="en" lang="en">Hessian matrix</span></span>
+          <span class="ipa" lang="en-fonipa">/ˈhes.i.ən ˈmeɪ.trɪks/</span>
+          <span class="use">将二阶偏导数排成矩阵，描述函数沿不同方向的局部弯曲情况。</span>
+        </span>
+      </button>
+      <button class="play" type="button" data-audio="c10-08" aria-label="朗读 Hessian matrix"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></button>
+    </div>
+    <div class="detail" id="d-c10-08" hidden>
+      <div class="dhead">
+        <dl class="facts"><div><dt>输入</dt><dd><code class="cmd">\nabla^2 f(x)</code></dd></div><div><dt>用途</dt><dd>将二阶偏导数排成矩阵，描述函数沿不同方向的局部弯曲情况。</dd></div></dl>
+      </div>
+      <button class="say ex" type="button" data-audio="c10-08-ex">
+        <span class="label sc" lang="en">example</span>
+        <span class="exm"><img class="m" src="m/f22d3c95739ba3.svg" alt="\nabla^2 f=2I" style="width:4.231em;height:1.058em;vertical-align:-0.194em" decoding="async"></span>
+        <span class="spoken" lang="en">The Hessian of F equals twice the identity matrix.</span>
+        <span class="meaning">对两个坐标的平方和，两项纯二阶偏导数都是 2，混合偏导数都是 0，所以海森矩阵是二阶单位矩阵的两倍。</span>
+        <span class="playmark"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></span>
+      </button>
+    </div>
+  </article>
+  <article class="entry" id="c10-09" data-ex="1">
+    <div class="eh">
+      <button class="toggle" type="button" aria-expanded="false" aria-controls="d-c10-09">
+        <span class="no">09</span>
+        <span class="sym"><img class="m" src="m/2899aeb886ad0f.svg" alt="\eta" style="width:0.532em;height:0.625em;vertical-align:-0.194em" decoding="async"></span>
+        <span class="names">
+          <span class="line1"><span class="cn">步长</span><span class="en" lang="en">step size</span></span>
+          <span class="ipa" lang="en-fonipa">/step saɪz/</span>
+          <span class="use">控制一次迭代沿给定方向移动多少。在梯度下降中，步长乘以梯度的长度才是实际移动距离。</span>
+        </span>
+      </button>
+      <button class="play" type="button" data-audio="c10-09" aria-label="朗读 step size"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></button>
+    </div>
+    <div class="detail" id="d-c10-09" hidden>
+      <div class="dhead">
+        <dl class="facts"><div><dt>输入</dt><dd><code class="cmd">\eta</code></dd></div><div><dt>用途</dt><dd>控制一次迭代沿给定方向移动多少。在梯度下降中，步长乘以梯度的长度才是实际移动距离。</dd></div></dl>
+      </div>
+      <button class="say ex" type="button" data-audio="c10-09-ex">
+        <span class="label sc" lang="en">example</span>
+        <span class="exm"><img class="m" src="m/9e8dc061b5df4a.svg" alt="\eta=\tfrac14" style="width:2.504em;height:1.190em;vertical-align:-0.345em" decoding="async"></span>
+        <span class="spoken" lang="en">Eta equals one quarter.</span>
+        <span class="meaning">步长取四分之一。若当前梯度的长度为 8，沿负梯度方向移动的距离就是 2。</span>
+        <span class="playmark"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></span>
+      </button>
+    </div>
+  </article>
+  <article class="entry" id="c10-10" data-ex="1">
+    <div class="eh">
+      <button class="toggle wide" type="button" aria-expanded="false" aria-controls="d-c10-10">
+        <span class="no">10</span>
+        <span class="sym"><img class="m" src="m/c1fc5b35f31af1.svg" alt="x_{k+1}=x_k-\eta\nabla f(x_k)" style="font-size:1.526rem;width:9.499em;height:1.000em;vertical-align:-0.250em" decoding="async"></span>
+        <span class="names">
+          <span class="line1"><span class="cn">梯度下降</span><span class="en" lang="en">gradient descent</span></span>
+          <span class="ipa" lang="en-fonipa">/ˈɡreɪ.di.ənt dɪˈsent/</span>
+          <span class="use">从当前点减去步长与梯度的乘积，得到下一次迭代的点。步长过大可能使目标值上升。</span>
+        </span>
+      </button>
+      <button class="play" type="button" data-audio="c10-10" aria-label="朗读 gradient descent"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></button>
+    </div>
+    <div class="detail" id="d-c10-10" hidden>
+      <div class="dhead">
+        <dl class="facts"><div><dt>输入</dt><dd><code class="cmd">x_{k+1}=x_k-\eta\nabla f(x_k)</code></dd></div><div><dt>用途</dt><dd>从当前点减去步长与梯度的乘积，得到下一次迭代的点。步长过大可能使目标值上升。</dd></div></dl>
+      </div>
+      <button class="say ex" type="button" data-audio="c10-10-ex">
+        <span class="label sc" lang="en">example</span>
+        <span class="exm"><img class="m" src="m/fbb59c90e68bb4.svg" alt="x_1=4-\tfrac14\times 8=2" style="width:8.270em;height:1.190em;vertical-align:-0.345em" decoding="async"></span>
+        <span class="spoken" lang="en">X sub one equals four minus one quarter times eight, which equals two.</span>
+        <span class="meaning">最小化 x 的平方时，从 4 出发，导数为 8。取四分之一的步长，一步走到 2，函数值从 16 降到 4。</span>
+        <span class="playmark"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></span>
+      </button>
+    </div>
+  </article>
+  <article class="entry" id="c10-11" data-ex="1">
+    <div class="eh">
+      <button class="toggle wide" type="button" aria-expanded="false" aria-controls="d-c10-11">
+        <span class="no">11</span>
+        <span class="sym"><img class="m" src="m/2716c999d0a6c4.svg" alt="\mathcal{L}(x,\lambda)" style="width:3.067em;height:1.000em;vertical-align:-0.250em" decoding="async"></span>
+        <span class="names">
+          <span class="line1"><span class="cn">拉格朗日函数</span><span class="en" lang="en">Lagrangian</span></span>
+          <span class="ipa" lang="en-fonipa">/ləˈɡrɑːn.dʒi.ən/</span>
+          <span class="use">把目标函数与乘上相应乘子的约束函数相加，便于一起分析目标和约束。</span>
+        </span>
+      </button>
+      <button class="play" type="button" data-audio="c10-11" aria-label="朗读 Lagrangian"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></button>
+    </div>
+    <div class="detail" id="d-c10-11" hidden>
+      <div class="dhead">
+        <dl class="facts"><div><dt>输入</dt><dd><code class="cmd">\mathcal{L}(x,\lambda)</code></dd></div><div><dt>用途</dt><dd>把目标函数与乘上相应乘子的约束函数相加，便于一起分析目标和约束。</dd></div></dl>
+      </div>
+      <button class="say ex" type="button" data-audio="c10-11-ex">
+        <span class="label sc" lang="en">example</span>
+        <span class="exm"><img class="m" src="m/d996be2b1c5b5f.svg" alt="\mathcal{L}=x^2+1+\lambda(1-x)" style="width:9.642em;height:1.114em;vertical-align:-0.250em" decoding="async"></span>
+        <span class="spoken" lang="en">The Lagrangian equals X squared plus one plus lambda times the quantity one minus X.</span>
+        <span class="meaning">要在 x 至少为 1 时最小化 x 的平方加 1，就把约束写成 1−x 不大于零，并给它配上非负乘子 λ。</span>
+        <span class="playmark"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></span>
+      </button>
+    </div>
+  </article>
+  <article class="entry" id="c10-12" data-ex="1">
+    <div class="eh">
+      <button class="toggle" type="button" aria-expanded="false" aria-controls="d-c10-12">
+        <span class="no">12</span>
+        <span class="sym"><img class="m" src="m/b3931f1ce298c5.svg" alt="\lambda" style="width:0.583em;height:0.694em;vertical-align:-0.000em" decoding="async"></span>
+        <span class="names">
+          <span class="line1"><span class="cn">拉格朗日乘子</span><span class="en" lang="en">Lagrange multiplier</span></span>
+          <span class="ipa" lang="en-fonipa">/ləˈɡrɑːndʒ ˈmʌl.tɪ.plaɪ.ə/</span>
+          <span class="use">给约束函数分配权重。在最小化问题中，写成小于等于零的约束对应非负乘子。</span>
+        </span>
+      </button>
+      <button class="play" type="button" data-audio="c10-12" aria-label="朗读 Lagrange multiplier"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></button>
+    </div>
+    <div class="detail" id="d-c10-12" hidden>
+      <div class="dhead">
+        <dl class="facts"><div><dt>输入</dt><dd><code class="cmd">\lambda</code></dd></div><div><dt>用途</dt><dd>给约束函数分配权重。在最小化问题中，写成小于等于零的约束对应非负乘子。</dd></div></dl>
+      </div>
+      <button class="say ex" type="button" data-audio="c10-12-ex">
+        <span class="label sc" lang="en">example</span>
+        <span class="exm"><img class="m" src="m/af48e5b3e5ff94.svg" alt="\lambda^*=2" style="width:2.876em;height:0.739em;vertical-align:-0.000em" decoding="async"></span>
+        <span class="spoken" lang="en">Lambda star equals two.</span>
+        <span class="meaning">最小化 x 的平方加 1，约束为 1−x 不大于零。最优点是 1，此处拉格朗日函数对 x 的导数为 2−λ，令它为零就得到 λ 为 2。</span>
+        <span class="playmark"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></span>
+      </button>
+    </div>
+  </article>
+</section>
+<nav class="chapnav"><a class="prev" href="09.html">09 信息论</a><a href="index.html">目录</a><span></span></nav>
+<footer class="foot"><a href="audio/credits.txt">音频为合成语音 · 来源说明</a><a href="assets/fonts/OFL.txt" lang="en">STIX Two · OFL</a></footer>
+</div>
+<div class="bar" role="region" aria-label="按章连播">
+  <button id="playall" class="primary" type="button" aria-pressed="false">本章连播</button>
+  <label class="exopt"><input type="checkbox" id="withex"> 含例式</label>
+  <div class="gap" role="radiogroup" aria-label="跟读间隔（秒）">
+    <button type="button" role="radio" data-gap="0" aria-checked="false">0</button>
+    <button type="button" role="radio" data-gap="2" aria-checked="true">2</button>
+    <button type="button" role="radio" data-gap="4" aria-checked="false">4</button>
+    <span class="gap-l">秒</span>
+  </div>
+  <p id="status" class="status" aria-live="polite"></p>
+</div>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

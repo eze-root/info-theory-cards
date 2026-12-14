@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F6F2EA">
+<title>07 概率论 · 数学符号与读音</title>
+<link rel="preload" href="assets/fonts/STIXTwoText-Regular.otf" as="font" type="font/otf" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="has-bar">
+<div class="page">
+<header class="head"><span><a href="index.html">数学符号与读音</a></span><span><span class="sc" lang="en">chapter</span> 07</span></header>
+<section class="chap-title">
+  <p class="chap-no">07</p>
+  <h1>概率论</h1>
+  <p class="chap-en sc" lang="en">Probability Theory</p>
+  <p class="chap-meta"><span>12 项</span><button class="link" type="button" id="expandall">全部展开</button></p>
+</section>
+<section class="entries" aria-label="概率论">
+  <article class="entry" id="c07-01" data-ex="1">
+    <div class="eh">
+      <button class="toggle" type="button" aria-expanded="false" aria-controls="d-c07-01">
+        <span class="no">01</span>
+        <span class="sym"><img class="m" src="m/4959627bdb8820.svg" alt="\Omega" style="width:0.722em;height:0.683em;vertical-align:-0.000em" decoding="async"></span>
+        <span class="names">
+          <span class="line1"><span class="cn">样本空间</span><span class="en" lang="en">sample space</span></span>
+          <span class="ipa" lang="en-fonipa">/ˈsɑːm.pəl speɪs/</span>
+          <span class="use">一次随机试验中所有可能结果组成的集合。</span>
+        </span>
+      </button>
+      <button class="play" type="button" data-audio="c07-01" aria-label="朗读 sample space"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></button>
+    </div>
+    <div class="detail" id="d-c07-01" hidden>
+      <div class="dhead">
+        <dl class="facts"><div><dt>输入</dt><dd><code class="cmd">\Omega</code></dd></div><div><dt>用途</dt><dd>一次随机试验中所有可能结果组成的集合。</dd></div></dl>
+      </div>
+      <button class="say ex" type="button" data-audio="c07-01-ex">
+        <span class="label sc" lang="en">example</span>
+        <span class="exm"><img class="m" src="m/b8bc14ff9d9f9c.svg" alt="\lvert\Omega\rvert=4" style="width:3.111em;height:1.000em;vertical-align:-0.250em" decoding="async"></span>
+        <span class="spoken" lang="en">The sample space omega contains four outcomes.</span>
+        <span class="meaning">抛两次硬币，按先后顺序共有正正、正反、反正、反反四种结果。</span>
+        <span class="playmark"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></span>
+      </button>
+    </div>
+  </article>
+  <article class="entry" id="c07-02" data-ex="1">
+    <div class="eh">
+      <button class="toggle wide" type="button" aria-expanded="false" aria-controls="d-c07-02">
+        <span class="no">02</span>
+        <span class="sym"><img class="m" src="m/bd04d81692cf83.svg" alt="P(A)" style="width:2.309em;height:1.000em;vertical-align:-0.250em" decoding="async"></span>
+        <span class="names">
+          <span class="line1"><span class="cn">概率</span><span class="en" lang="en">probability</span></span>
+          <span class="ipa" lang="en-fonipa">/ˌprɒb.əˈbɪl.ə.ti/</span>
+          <span class="use">度量事件发生的可能性，最小为 0，最大为 1。</span>
+        </span>
+      </button>
+      <button class="play" type="button" data-audio="c07-02" aria-label="朗读 probability"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></button>
+    </div>
+    <div class="detail" id="d-c07-02" hidden>
+      <div class="dhead">
+        <dl class="facts"><div><dt>输入</dt><dd><code class="cmd">P(A)</code></dd></div><div><dt>用途</dt><dd>度量事件发生的可能性，最小为 0，最大为 1。</dd></div></dl>
+      </div>
+      <button class="say ex" type="button" data-audio="c07-02-ex">
+        <span class="label sc" lang="en">example</span>
+        <span class="exm"><img class="m" src="m/69b3ff29cb0693.svg" alt="P(A)=\frac{1}{2}" style="width:4.382em;height:2.007em;vertical-align:-0.686em" decoding="async"></span>
+        <span class="spoken" lang="en">The probability of A is one half.</span>
+        <span class="meaning">抛公平硬币，事件 A 表示第一抛为正面，其概率为二分之一。</span>
+        <span class="playmark"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></span>
+      </button>
+    </div>
+  </article>
+  <article class="entry" id="c07-03" data-ex="1">
+    <div class="eh">
+      <button class="toggle" type="button" aria-expanded="false" aria-controls="d-c07-03">
+        <span class="no">03</span>
+        <span class="sym"><img class="m" src="m/fb41bbcdc5de11.svg" alt="A^{c}" style="width:1.157em;height:0.683em;vertical-align:-0.000em" decoding="async"></span>
+        <span class="names">
+          <span class="line1"><span class="cn">对立事件</span><span class="en" lang="en">complement</span></span>
+          <span class="ipa" lang="en-fonipa">/ˈkɒm.plɪ.mənt/</span>
+          <span class="use">由样本空间中所有不属于 A 的结果组成。</span>
+        </span>
+      </button>
+      <button class="play" type="button" data-audio="c07-03" aria-label="朗读 complement"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></button>
+    </div>
+    <div class="detail" id="d-c07-03" hidden>
+      <div class="dhead">
+        <dl class="facts"><div><dt>输入</dt><dd><code class="cmd">A^{c}</code></dd></div><div><dt>用途</dt><dd>由样本空间中所有不属于 A 的结果组成。</dd></div></dl>
+      </div>
+      <button class="say ex" type="button" data-audio="c07-03-ex">
+        <span class="label sc" lang="en">example</span>
+        <span class="exm"><img class="m" src="m/62c3393ffb8c66.svg" alt="P(A^c)=1-P(A)" style="width:8.080em;height:1.000em;vertical-align:-0.250em" decoding="async"></span>
+        <span class="spoken" lang="en">The probability of the complement of A equals one minus the probability of A.</span>
+        <span class="meaning">第一抛为正面与第一抛为反面互为对立事件，概率之和为 1。</span>
+        <span class="playmark"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></span>
+      </button>
+    </div>
+  </article>
+  <article class="entry" id="c07-04" data-ex="1">
+    <div class="eh">
+      <button class="toggle wide" type="button" aria-expanded="false" aria-controls="d-c07-04">
+        <span class="no">04</span>
+        <span class="sym"><img class="m" src="m/766349d42cbd0b.svg" alt="P(A\cap B)" style="width:4.228em;height:1.000em;vertical-align:-0.250em" decoding="async"></span>
+        <span class="names">
+          <span class="line1"><span class="cn">联合概率</span><span class="en" lang="en">joint probability</span></span>
+          <span class="ipa" lang="en-fonipa">/dʒɔɪnt ˌprɒb.əˈbɪl.ə.ti/</span>
+          <span class="use">表示两个事件同时发生的概率。</span>
+        </span>
+      </button>
+      <button class="play" type="button" data-audio="c07-04" aria-label="朗读 joint probability"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></button>
+    </div>
+    <div class="detail" id="d-c07-04" hidden>
+      <div class="dhead">
+        <dl class="facts"><div><dt>输入</dt><dd><code class="cmd">P(A\cap B)</code></dd></div><div><dt>用途</dt><dd>表示两个事件同时发生的概率。</dd></div></dl>
+      </div>
+      <button class="say ex" type="button" data-audio="c07-04-ex">
+        <span class="label sc" lang="en">example</span>
+        <span class="exm"><img class="m" src="m/ffc6bd7e1650a0.svg" alt="P(A\cap B)=\frac{1}{4}" style="width:6.302em;height:2.007em;vertical-align:-0.686em" decoding="async"></span>
+        <span class="spoken" lang="en">The probability of both A and B occurring is one quarter.</span>
+        <span class="meaning">独立抛两次公平硬币，A、B 分别表示第一抛、第二抛为正面。两次都是正面的概率为四分之一。</span>
+        <span class="playmark"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></span>
+      </button>
+    </div>
+  </article>
+  <article class="entry" id="c07-05" data-ex="1">
+    <div class="eh">
+      <button class="toggle wide" type="button" aria-expanded="false" aria-controls="d-c07-05">
+        <span class="no">05</span>
+        <span class="sym"><img class="m" src="m/baef44cb712143.svg" alt="P(A\mid C)" style="width:3.928em;height:1.000em;vertical-align:-0.250em" decoding="async"></span>
+        <span class="names">
+          <span class="line1"><span class="cn">条件概率</span><span class="en" lang="en">conditional probability</span></span>
+          <span class="ipa" lang="en-fonipa">/kənˈdɪʃ.ən.əl ˌprɒb.əˈbɪl.ə.ti/</span>
+          <span class="use">在已知 C 发生的条件下求 A 的概率，要求 C 的概率大于零。</span>
+        </span>
+      </button>
+      <button class="play" type="button" data-audio="c07-05" aria-label="朗读 conditional probability"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></button>
+    </div>
+    <div class="detail" id="d-c07-05" hidden>
+      <div class="dhead">
+        <dl class="facts"><div><dt>输入</dt><dd><code class="cmd">P(A\mid C)</code></dd></div><div><dt>用途</dt><dd>在已知 C 发生的条件下求 A 的概率，要求 C 的概率大于零。</dd></div></dl>
+      </div>
+      <button class="say ex" type="button" data-audio="c07-05-ex">
+        <span class="label sc" lang="en">example</span>
+        <span class="exm"><img class="m" src="m/1a2ca9c9117e8f.svg" alt="P(A\mid C)=\frac{2}{3}" style="width:6.002em;height:2.007em;vertical-align:-0.686em" decoding="async"></span>
+        <span class="spoken" lang="en">The probability of A given C is two thirds.</span>
+        <span class="meaning">独立抛两次公平硬币。已知至少一次正面（C），剩下三种等可能结果，其中两种第一抛为正面（A）。</span>
+        <span class="playmark"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></span>
+      </button>
+    </div>
+  </article>
+  <article class="entry" id="c07-06" data-ex="1">
+    <div class="eh">
+      <button class="toggle wide" type="button" aria-expanded="false" aria-controls="d-c07-06">
+        <span class="no">06</span>
+        <span class="sym"><img class="m" src="m/5cb5cf3db60df4.svg" alt="A\perp B" style="width:2.892em;height:0.694em;vertical-align:-0.000em" decoding="async"></span>
+        <span class="names">
+          <span class="line1"><span class="cn">独立性</span><span class="en" lang="en">independence</span></span>
+          <span class="ipa" lang="en-fonipa">/ˌɪn.dɪˈpen.dəns/</span>
+          <span class="use">两个事件的联合概率等于各自概率的乘积时，它们相互独立。</span>
+        </span>
+      </button>
+      <button class="play" type="button" data-audio="c07-06" aria-label="朗读 independence"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></button>
+    </div>
+    <div class="detail" id="d-c07-06" hidden>
+      <div class="dhead">
+        <dl class="facts"><div><dt>输入</dt><dd><code class="cmd">A\perp B</code></dd></div><div><dt>用途</dt><dd>两个事件的联合概率等于各自概率的乘积时，它们相互独立。</dd></div></dl>
+      </div>
+      <button class="say ex" type="button" data-audio="c07-06-ex">
+        <span class="label sc" lang="en">example</span>
+        <span class="exm"><img class="m" src="m/db20bd95fa94db.svg" alt="P(A\mid B)=P(A)" style="width:7.593em;height:1.000em;vertical-align:-0.250em" decoding="async"></span>
+        <span class="spoken" lang="en">The probability of A given B equals the probability of A.</span>
+        <span class="meaning">独立抛两次公平硬币。知道第二抛为正面（B），第一抛为正面（A）的概率仍为一半。</span>
+        <span class="playmark"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></span>
+      </button>
+    </div>
+  </article>
+  <article class="entry" id="c07-07" data-ex="1">
+    <div class="eh">
+      <button class="toggle" type="button" aria-expanded="false" aria-controls="d-c07-07">
+        <span class="no">07</span>
+        <span class="sym"><img class="m" src="m/c032adc1ff629c.svg" alt="X" style="width:0.907em;height:0.683em;vertical-align:-0.000em" decoding="async"></span>
+        <span class="names">
+          <span class="line1"><span class="cn">随机变量</span><span class="en" lang="en">random variable</span></span>
+          <span class="ipa" lang="en-fonipa">/ˈræn.dəm ˈveə.ri.ə.bəl/</span>
+          <span class="use">按固定规则给每个试验结果赋一个数值。</span>
+        </span>
+      </button>
+      <button class="play" type="button" data-audio="c07-07" aria-label="朗读 random variable"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></button>
+    </div>
+    <div class="detail" id="d-c07-07" hidden>
+      <div class="dhead">
+        <dl class="facts"><div><dt>输入</dt><dd><code class="cmd">X</code></dd></div><div><dt>用途</dt><dd>按固定规则给每个试验结果赋一个数值。</dd></div></dl>
+      </div>
+      <button class="say ex" type="button" data-audio="c07-07-ex">
+        <span class="label sc" lang="en">example</span>
+        <span class="exm"><img class="m" src="m/8055cc82aebe88.svg" alt="X(\mathrm{HT})=1" style="width:4.990em;height:1.000em;vertical-align:-0.250em" decoding="async"></span>
+        <span class="spoken" lang="en">X of heads followed by tails equals one.</span>
+        <span class="meaning">用 X 记录两次抛硬币的正面次数。先正面（H）后反面（T），就记为 1。</span>
+        <span class="playmark"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></span>
+      </button>
+    </div>
+  </article>
+  <article class="entry" id="c07-08" data-ex="1">
+    <div class="eh">
+      <button class="toggle wide" type="button" aria-expanded="false" aria-controls="d-c07-08">
+        <span class="no">08</span>
+        <span class="sym"><img class="m" src="m/2c3f728f870474.svg" alt="p_X(x)" style="width:2.613em;height:1.000em;vertical-align:-0.250em" decoding="async"></span>
+        <span class="names">
+          <span class="line1"><span class="cn">概率质量函数</span><span class="en" lang="en">probability mass function</span></span>
+          <span class="ipa" lang="en-fonipa">/ˌprɒb.əˈbɪl.ə.ti mæs ˈfʌŋk.ʃən/</span>
+          <span class="use">给出离散随机变量恰好取某个值的概率。</span>
+        </span>
+      </button>
+      <button class="play" type="button" data-audio="c07-08" aria-label="朗读 probability mass function"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></button>
+    </div>
+    <div class="detail" id="d-c07-08" hidden>
+      <div class="dhead">
+        <dl class="facts"><div><dt>输入</dt><dd><code class="cmd">p_X(x)</code></dd></div><div><dt>用途</dt><dd>给出离散随机变量恰好取某个值的概率。</dd></div></dl>
+      </div>
+      <button class="say ex" type="button" data-audio="c07-08-ex">
+        <span class="label sc" lang="en">example</span>
+        <span class="exm"><img class="m" src="m/2535937fc42de3.svg" alt="p_X(1)=\frac{1}{2}" style="width:4.614em;height:2.007em;vertical-align:-0.686em" decoding="async"></span>
+        <span class="spoken" lang="en">Lowercase p sub X of one equals one half.</span>
+        <span class="meaning">独立抛两次公平硬币，正面恰好出现一次的有正反、反正，占四种等可能结果的一半。</span>
+        <span class="playmark"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></span>
+      </button>
+    </div>
+  </article>
+  <article class="entry" id="c07-09" data-ex="1">
+    <div class="eh">
+      <button class="toggle wide" type="button" aria-expanded="false" aria-controls="d-c07-09">
+        <span class="no">09</span>
+        <span class="sym"><img class="m" src="m/14b29008972f93.svg" alt="F_X(x)" style="width:2.753em;height:1.000em;vertical-align:-0.250em" decoding="async"></span>
+        <span class="names">
+          <span class="line1"><span class="cn">累积分布函数</span><span class="en" lang="en">cumulative distribution function</span></span>
+          <span class="ipa" lang="en-fonipa">/ˈkjuː.mjə.lə.tɪv ˌdɪs.trɪˈbjuː.ʃən ˈfʌŋk.ʃən/</span>
+          <span class="use">给出随机变量 X 小于或等于指定值 x 的概率。</span>
+        </span>
+      </button>
+      <button class="play" type="button" data-audio="c07-09" aria-label="朗读 cumulative distribution function"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></button>
+    </div>
+    <div class="detail" id="d-c07-09" hidden>
+      <div class="dhead">
+        <dl class="facts"><div><dt>输入</dt><dd><code class="cmd">F_X(x)</code></dd></div><div><dt>用途</dt><dd>给出随机变量 X 小于或等于指定值 x 的概率。</dd></div></dl>
+      </div>
+      <button class="say ex" type="button" data-audio="c07-09-ex">
+        <span class="label sc" lang="en">example</span>
+        <span class="exm"><img class="m" src="m/95d5d19f7bda45.svg" alt="F_X(1)=\frac{3}{4}" style="width:4.754em;height:2.007em;vertical-align:-0.686em" decoding="async"></span>
+        <span class="spoken" lang="en">Capital F sub X of one equals three quarters.</span>
+        <span class="meaning">独立抛两次公平硬币，只有正正不符合“至多一次正面”，其余三种结果合占四分之三。</span>
+        <span class="playmark"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></span>
+      </button>
+    </div>
+  </article>
+  <article class="entry" id="c07-10" data-ex="1">
+    <div class="eh">
+      <button class="toggle wide" type="button" aria-expanded="false" aria-controls="d-c07-10">
+        <span class="no">10</span>
+        <span class="sym"><img class="m" src="m/c0c0492b944f21.svg" alt="f_Y(y)" style="width:2.486em;height:1.000em;vertical-align:-0.250em" decoding="async"></span>
+        <span class="names">
+          <span class="line1"><span class="cn">概率密度</span><span class="en" lang="en">probability density</span></span>
+          <span class="ipa" lang="en-fonipa">/ˌprɒb.əˈbɪl.ə.ti ˈden.sɪ.ti/</span>
+          <span class="use">对密度在一个区间上积分，就得到随机变量落在该区间的概率。</span>
+        </span>
+      </button>
+      <button class="play" type="button" data-audio="c07-10" aria-label="朗读 probability density"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></button>
+    </div>
+    <div class="detail" id="d-c07-10" hidden>
+      <div class="dhead">
+        <dl class="facts"><div><dt>输入</dt><dd><code class="cmd">f_Y(y)</code></dd></div><div><dt>用途</dt><dd>对密度在一个区间上积分，就得到随机变量落在该区间的概率。</dd></div></dl>
+      </div>
+      <button class="say ex" type="button" data-audio="c07-10-ex">
+        <span class="label sc" lang="en">example</span>
+        <span class="exm"><img class="m" src="m/6ad717a1c2f3c5.svg" alt="f_Y(0.2)=2" style="width:5.071em;height:1.000em;vertical-align:-0.250em" decoding="async"></span>
+        <span class="spoken" lang="en">Lowercase f sub Y of zero point two equals two.</span>
+        <span class="meaning">若 Y 在 0 到 0.5 上均匀分布，密度为 2，乘以区间长度 0.5 得总概率 1。</span>
+        <span class="playmark"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></span>
+      </button>
+    </div>
+  </article>
+  <article class="entry" id="c07-11" data-ex="1">
+    <div class="eh">
+      <button class="toggle wide" type="button" aria-expanded="false" aria-controls="d-c07-11">
+        <span class="no">11</span>
+        <span class="sym"><img class="m" src="m/ec17182f1643b7.svg" alt="\mathbb{E}[X]" style="width:2.129em;height:1.000em;vertical-align:-0.250em" decoding="async"></span>
+        <span class="names">
+          <span class="line1"><span class="cn">数学期望</span><span class="en" lang="en">expected value</span></span>
+          <span class="ipa" lang="en-fonipa">/ɪkˈspek.tɪd ˈvæl.juː/</span>
+          <span class="use">描述随机变量的平均水平。对有限个取值，按各自概率加权求和。</span>
+        </span>
+      </button>
+      <button class="play" type="button" data-audio="c07-11" aria-label="朗读 expected value"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></button>
+    </div>
+    <div class="detail" id="d-c07-11" hidden>
+      <div class="dhead">
+        <dl class="facts"><div><dt>输入</dt><dd><code class="cmd">\mathbb{E}[X]</code></dd></div><div><dt>用途</dt><dd>描述随机变量的平均水平。对有限个取值，按各自概率加权求和。</dd></div></dl>
+      </div>
+      <button class="say ex" type="button" data-audio="c07-11-ex">
+        <span class="label sc" lang="en">example</span>
+        <span class="exm"><img class="m" src="m/8bb4005eba3a9a.svg" alt="\mathbb{E}[X]=1" style="width:3.962em;height:1.000em;vertical-align:-0.250em" decoding="async"></span>
+        <span class="spoken" lang="en">The expected value of X is one.</span>
+        <span class="meaning">独立抛两次公平硬币，每抛平均贡献半次正面，所以正面次数 X 的期望为 1。</span>
+        <span class="playmark"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></span>
+      </button>
+    </div>
+  </article>
+  <article class="entry" id="c07-12" data-ex="1">
+    <div class="eh">
+      <button class="toggle wide" type="button" aria-expanded="false" aria-controls="d-c07-12">
+        <span class="no">12</span>
+        <span class="sym"><img class="m" src="m/f562ccbdee01fc.svg" alt="\operatorname{Var}(X)" style="width:3.243em;height:1.000em;vertical-align:-0.250em" decoding="async"></span>
+        <span class="names">
+          <span class="line1"><span class="cn">方差</span><span class="en" lang="en">variance</span></span>
+          <span class="ipa" lang="en-fonipa">/ˈveə.ri.əns/</span>
+          <span class="use">先算取值与均值之差的平方，再求期望，衡量取值有多分散。</span>
+        </span>
+      </button>
+      <button class="play" type="button" data-audio="c07-12" aria-label="朗读 variance"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></button>
+    </div>
+    <div class="detail" id="d-c07-12" hidden>
+      <div class="dhead">
+        <dl class="facts"><div><dt>输入</dt><dd><code class="cmd">\operatorname{Var}(X)</code></dd></div><div><dt>用途</dt><dd>先算取值与均值之差的平方，再求期望，衡量取值有多分散。</dd></div></dl>
+      </div>
+      <button class="say ex" type="button" data-audio="c07-12-ex">
+        <span class="label sc" lang="en">example</span>
+        <span class="exm"><img class="m" src="m/213921b195e95c.svg" alt="\operatorname{Var}(X)=\frac{1}{2}" style="width:5.316em;height:2.007em;vertical-align:-0.686em" decoding="async"></span>
+        <span class="spoken" lang="en">The variance of X is one half.</span>
+        <span class="meaning">独立抛两次公平硬币，正面次数的均值为 1。四种等可能结果的平方偏差为 1、0、0、1，平均为一半。</span>
+        <span class="playmark"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6l7.4-4.8z"/></svg></span>
+      </button>
+    </div>
+  </article>
+</section>
+<nav class="chapnav"><a class="prev" href="06.html">06 线性代数</a><a href="index.html">目录</a><a class="next" href="08.html">08 数理统计</a></nav>
+<footer class="foot"><a href="audio/credits.txt">音频为合成语音 · 来源说明</a><a href="assets/fonts/OFL.txt" lang="en">STIX Two · OFL</a></footer>
+</div>
+<div class="bar" role="region" aria-label="按章连播">
+  <button id="playall" class="primary" type="button" aria-pressed="false">本章连播</button>
+  <label class="exopt"><input type="checkbox" id="withex"> 含例式</label>
+  <div class="gap" role="radiogroup" aria-label="跟读间隔（秒）">
+    <button type="button" role="radio" data-gap="0" aria-checked="false">0</button>
+    <button type="button" role="radio" data-gap="2" aria-checked="true">2</button>
+    <button type="button" role="radio" data-gap="4" aria-checked="false">4</button>
+    <span class="gap-l">秒</span>
+  </div>
+  <p id="status" class="status" aria-live="polite"></p>
+</div>
+<script src="assets/app.js" defer></script>
+</body>
+</html>
