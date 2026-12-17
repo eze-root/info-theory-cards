@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F6F2EA">
+<title>自测 · 数学符号与读音</title>
+<link rel="preload" href="assets/fonts/STIXTwoText-Regular.otf" as="font" type="font/otf" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="page quiz-page">
+<header class="head"><span><a href="index.html">数学符号与读音</a></span><span><a id="q-back-chap" href="01.html">01 希腊字母 · 点读</a><span id="q-head-label" class="sc" lang="en" hidden>self-test</span></span></header>
+<section class="q-controls" aria-label="练习设置">
+  <div class="q-tabs" role="group" aria-label="练习模式">
+    <button type="button" class="q-tab" data-mode="name" aria-pressed="true">看名读音</button>
+    <button type="button" class="q-tab" data-mode="meaning" aria-pressed="false">看含义选符号</button>
+    <button type="button" class="q-tab" data-mode="symbol" aria-pressed="false">看符号读音</button>
+  </div>
+  <div class="q-scope">
+    <select id="q-chapter" class="q-select" aria-label="选择章节"></select>
+    <div class="q-count" role="group" aria-label="每轮题数">
+      <button type="button" data-count="10" aria-pressed="true">10 题</button>
+      <button type="button" id="q-count-all" data-count="all" aria-pressed="false">整章</button>
+    </div>
+    <span id="q-progress" class="q-prog" aria-live="polite">1 / 10</span>
+  </div>
+  <div class="q-bar" aria-hidden="true"><div id="q-bar-fill" class="q-bar-fill"></div></div>
+</section>
+<main id="q-stage" class="q-stage" aria-live="polite"></main>
+<section id="q-summary" class="q-summary" hidden aria-live="polite"></section>
+<footer class="foot"><a href="audio/credits.txt">音频为合成语音 · 来源说明</a><a href="assets/fonts/OFL.txt" lang="en">STIX Two · OFL</a></footer>
+</div>
+<script src="assets/quiz-data.js" defer></script>
+<script src="assets/quiz.js" defer></script>
+</body>
+</html>
